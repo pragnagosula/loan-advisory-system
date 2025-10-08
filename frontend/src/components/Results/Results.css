@@ -1,0 +1,147 @@
+.results-container {
+  padding: 20px;
+}
+
+.result-card {
+  text-align: center;
+  padding: 40px;
+  border-radius: 10px;
+  margin-bottom: 30px;
+}
+
+.result-card.approved {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+}
+
+.result-card.rejected {
+  background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+  color: white;
+}
+
+.result-icon {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 48px;
+  margin: 0 auto 20px;
+}
+
+.result-card h2 {
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.probability {
+  font-size: 18px;
+  margin-bottom: 20px;
+}
+
+.confidence-badge {
+  display: inline-block;
+  padding: 10px 20px;
+  background: rgba(255, 255, 255, 0.3);
+  border-radius: 20px;
+  font-weight: 600;
+}
+
+.factors-card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-left: 4px solid #ddd;
+}
+
+.factors-card.positive {
+  border-left-color: #27ae60;
+}
+
+.factors-card.negative {
+  border-left-color: #e74c3c;
+}
+
+.factors-card h3 {
+  color: #333;
+  margin-bottom: 15px;
+  font-size: 18px;
+}
+
+.factors-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.factor-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px;
+  background: #f9f9f9;
+  border-radius: 5px;
+}
+
+.factor-name {
+  color: #555;
+}
+
+.factor-impact {
+  font-weight: bold;
+  padding: 4px 12px;
+  border-radius: 15px;
+  background: #e8f5e9;
+  color: #27ae60;
+}
+
+.factors-card.negative .factor-impact {
+  background: #ffebee;
+  color: #e74c3c;
+}
+
+.score-card {
+  background: white;
+  border-radius: 10px;
+  padding: 25px;
+  margin-bottom: 20px;
+}
+
+.score-card h3 {
+  color: #333;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+.score-display {
+  text-align: center;
+}
+
+.score-bar {
+  width: 100%;
+  height: 30px;
+  background: #e0e0e0;
+  border-radius: 15px;
+  overflow: hidden;
+  margin-bottom: 10px;
+}
+
+.score-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+  transition: width 1s ease;
+}
+
+.score-display p {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+}
+
+.results-actions {
+  text-align: center;
+  margin-top: 30px;
+}
